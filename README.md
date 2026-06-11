@@ -38,11 +38,11 @@
 
 </div>
 
-## 🏆 GitHub Trophies
+## 📈 Contribution Graph
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=jumpino27&theme=darkhub&no-frame=true&no-bg=true&margin-w=4&row=1&column=7" alt="GitHub Trophies" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=jumpino27&theme=react-dark&hide_border=true&bg_color=0D1117&color=E6EDF3&line=FF5A36&point=58A6FF&area=true" alt="Contribution Graph" />
 
 </div>
 
