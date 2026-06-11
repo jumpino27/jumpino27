@@ -26,6 +26,10 @@
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white)
 
+## 🎬 Meet Jumpino
+
+<!-- DROP VIDEO ON THE NEXT LINE (drag jumpino-profile-video.mp4 here in the web editor) -->
+
 ## 📊 GitHub Stats:
 
 <div align="center">
