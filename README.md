@@ -10,6 +10,10 @@
 
 ---
 
+<table>
+<tr>
+<td valign="top" width="62%">
+
 ## 💻 Tech Stack:
 
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
@@ -26,9 +30,18 @@
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white)
 
-## 🎬 Meet Jumpino
+</td>
+<td valign="top" width="38%" align="center">
 
-<!-- DROP VIDEO ON THE NEXT LINE (drag jumpino-profile-video.mp4 here in the web editor) -->
+<a href="media/jumpino-intro.mp4">
+<img src="media/jumpino-intro.gif" width="270" alt="Meet Jumpino — avatar intro" />
+</a>
+
+<sub>🔊 <a href="media/jumpino-intro.mp4"><b>watch with sound</b></a></sub>
+
+</td>
+</tr>
+</table>
 
 ## 📊 GitHub Stats:
 
